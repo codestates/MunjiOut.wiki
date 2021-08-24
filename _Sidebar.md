@@ -1,4 +1,4 @@
-- Home
+- [Home](https://github.com/codestates/MunjiOut/wiki)
 
 - About Team
     - [Worklog](https://github.com/codestates/MunjiOut/wiki/Worklog)
