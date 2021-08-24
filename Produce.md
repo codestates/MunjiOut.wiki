@@ -1,5 +1,0 @@
-- Requirements
-- Flow Chart
-- Wireframe
-- DB Schema
-- UI
