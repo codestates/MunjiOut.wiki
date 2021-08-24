@@ -7,5 +7,5 @@
     - [Requirements]()
     - [DB schema](https://github.com/codestates/MunjiOut/wiki/DB-Schema)
     - [Wireframe](https://github.com/codestates/MunjiOut/wiki/Wireframe)
-    - [API]()
+    - [API](https://github.com/codestates/MunjiOut/wiki/API)
     - [FlowChart](https://github.com/codestates/MunjiOut/wiki/Flowchart)
