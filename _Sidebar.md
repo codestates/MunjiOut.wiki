@@ -1,11 +1,11 @@
 - Home
 
 - About Team
-    - [Worklog](link)
-    - [Team Rule](link)
+    - [Worklog]()
+    - [Team Rule](https://github.com/codestates/MunjiOut/wiki/Team-Rule)
 - Produce
-    - [Requirements](link)
-    - [DB schema](link)
-    - [Wireframe](link)
-    - [API](link)
-    - [FlowChart](link)
+    - [Requirements]()
+    - [DB schema](https://github.com/codestates/MunjiOut/wiki/DB-Schema)
+    - [Wireframe](https://github.com/codestates/MunjiOut/wiki/Wireframe)
+    - [API]()
+    - [FlowChart](https://github.com/codestates/MunjiOut/wiki/Flowchart)
