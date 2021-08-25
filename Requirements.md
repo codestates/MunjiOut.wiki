@@ -12,7 +12,7 @@
 ## Advanced
 ### Features
 - 미세먼지 수준 알림 (카톡알림, 수신선택 여부)
-- DB => MyPage : 비밀번호 Crypto
+- DB ▶️ MyPage : 비밀번호 Crypto
 - 소셜로그인
 
 ## Nightmare
