@@ -1,11 +1,19 @@
 ## Main Page
-<img width="651" alt="Screen Shot 2021-08-24 at 2 43 54 PM" src="https://user-images.githubusercontent.com/29108753/130562730-f0fecacd-3857-450f-8db6-d2724de5e6d0.png">
+<img src = "https://user-images.githubusercontent.com/29108753/130744195-145b09cb-9e30-4bd6-bc34-a0f41ed4731c.png" width="600px">
+
+Before logging in
+
+
+<img src = "https://user-images.githubusercontent.com/29108753/130744256-5bcae237-f6fa-44eb-a0df-903723c2c74f.png" width="600px">
+
+After logging in
 
 ## Log-In Page
-<img width="618" alt="Screen Shot 2021-08-24 at 2 44 09 PM" src="https://user-images.githubusercontent.com/29108753/130562774-677c43a2-2374-4f96-9592-353bc5cff7b4.png">
+<img src = "https://user-images.githubusercontent.com/29108753/130745023-13539faa-7008-4b11-a603-9e5d1e5693ee.png" width="600px">
 
 ## Sign-Up Page
-<img width="606" alt="Screen Shot 2021-08-24 at 2 44 24 PM" src="https://user-images.githubusercontent.com/29108753/130562940-5930d095-93a4-497c-be38-2f627f47cc2e.png">
+<img src = "https://user-images.githubusercontent.com/29108753/130745084-ea9aad6a-ebdc-421d-ba07-58832b7b8ce8.png" width="600px">
 
 ## My Page
-<img width="649" alt="Screen Shot 2021-08-24 at 2 45 16 PM" src="https://user-images.githubusercontent.com/29108753/130562868-3351d990-4798-43f8-ac50-76c3a6d38e6e.png">
+<img src = "https://user-images.githubusercontent.com/29108753/130745128-d2491460-26b7-4a6d-a539-661a4ed50e9e.png" width="600px">
+
