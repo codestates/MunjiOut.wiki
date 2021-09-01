@@ -9,7 +9,7 @@
 
 
 ## LOGO
-![자산 2](https://user-images.githubusercontent.com/39267361/130593015-8ab9f6e8-794e-42d7-af51-ffa7a880cacb.png)
+![munjiout-logo](https://user-images.githubusercontent.com/45756034/131650249-204efe2b-933d-4da0-9c87-b87efc77c228.png)
 
 ## About
  - `먼지아웃(MunjiOut)`은 여러분이 검색한 지역의 미세먼지 수치를 확인할 수 있습니다.
