@@ -42,7 +42,6 @@ Ex. `ClientSide`
 
 ### Lint
 1. tool: Prettier
-2. rule: 구두 합의
 
 ### 코드리뷰 시간
 1. 매일 오후 5시
