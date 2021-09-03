@@ -48,3 +48,4 @@ Ex. `ClientSide`
 
 ### Devlog 작성
 1. 매주 2개 이상
+[Devlog link](https://github.com/codestates/MunjiOut/projects/1)
