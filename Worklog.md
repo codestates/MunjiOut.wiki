@@ -2,6 +2,7 @@
 ### 김용우
 <details>
 <summary>Team-leader, Front-end</summary>
+
 - stack: React
 - contributions: **Main 페이지, SearchBar, City Card 구현**
 
