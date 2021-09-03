@@ -2,9 +2,8 @@
 ### 김용우
 <details>
 <summary>Team-leader, Front-end</summary>
-
 - stack: React
-- contributions: **main 페이지 구현**
+- contributions: **Main 페이지, SearchBar, City Card 구현**
 
 </details>
 
@@ -13,7 +12,7 @@
 <summary>Front-end</summary>
 
 - stack: React
-- contributions: **signup, login, mypage 페이지 구현**
+- contributions: **Signup, Login, Mypage 페이지, Modal 창 구현**
 
 </details>
 
@@ -22,7 +21,7 @@
 <summary>Back-end</summary>
 
 - stack: node.js, Express
-- contributions: **mypage, locations 컨트롤러 구현**
+- contributions: **mypage, Unset/setLocations 컨트롤러 구현, Schema 설계**
 
 </details>
 
