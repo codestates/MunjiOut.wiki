@@ -1,11 +1,3 @@
-**Mobile vs. Web**
-
-<img height="495" alt="mainpagemobile" src="https://user-images.githubusercontent.com/29108753/132062987-94bd0b8f-beb4-4405-9cf5-fd76f9ad7ce9.png">
-<br><br>
-
-<img width="608" alt="maipageweb" src="https://user-images.githubusercontent.com/29108753/132062991-da4e617e-a9e9-4c5e-aa8b-9092f5191880.png">
-
-<br>
 <details>
 
 <summary>Mobile</summary>
@@ -103,3 +95,12 @@
 
 <img src = "https://user-images.githubusercontent.com/45756034/131839046-0c90ab57-5001-4d36-9a2e-26a7cc0f4f32.gif" width="650px">
 </details>
+<br>
+
+
+**Mobile vs. Web**
+
+<img height="495" alt="mainpagemobile" src="https://user-images.githubusercontent.com/29108753/132062987-94bd0b8f-beb4-4405-9cf5-fd76f9ad7ce9.png">
+<br><br>
+
+<img width="608" alt="maipageweb" src="https://user-images.githubusercontent.com/29108753/132062991-da4e617e-a9e9-4c5e-aa8b-9092f5191880.png">
