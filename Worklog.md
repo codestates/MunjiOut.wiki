@@ -13,7 +13,8 @@
 <summary>Front-end</summary>
 
 - stack: React
-- contributions: **Signup, Login, Mypage 페이지, Modal 창 구현**
+- contributions
+   - **Signup, Login, Mypage 페이지, Modal 창 구현**
 
 </details>
 
