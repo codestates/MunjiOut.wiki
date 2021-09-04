@@ -13,13 +13,7 @@
 <summary>Front-end</summary>
 
 - stack: React
-- contributions
-   - **Signup page**
-      - 이메일, 비밀번호, 전화번호 유효성 검사 기능 구현
-    
-   - **Login page**
-   - **Mypage** 
-   - **Modal**
+- contributions: **Signup, Login, Mypage 페이지, Modal 창 구현**
 
 </details>
 
