@@ -1,4 +1,5 @@
 ### Client: Functions Flowchart
-![스크린샷 2021-09-01 오후 6 41 36](https://user-images.githubusercontent.com/45756034/131649612-c0ac7909-827c-488e-b39e-12d45fb86bb7.png)
+<img width="925" alt="client_flowchart" src="https://user-images.githubusercontent.com/29108753/132075882-3a7505ad-daa3-4ce0-8136-7917ee351427.png">
+
 ### Server: System Architecture
-![스크린샷 2021-09-01 오후 6 35 55](https://user-images.githubusercontent.com/45756034/131648862-a59bacb9-720d-4bfc-aa51-01ccd7f99a98.png)
+<img width="925" alt="system_architecture" src="https://user-images.githubusercontent.com/45756034/131592859-63e408ef-6098-446a-94d9-78161ada303c.png">
